@@ -1,0 +1,13 @@
+# ZeitApp – Abhängigkeiten
+# pip install -r requirements.txt
+
+PySide6>=6.6.0
+reportlab>=4.0.0
+easyocr>=1.7.0
+opencv-python>=4.8.0
+pdf2image>=1.17.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Poppler für Windows (pdf2image) – bereits eingerichtet:
+# Pfad: C:\Daten\App Zeiterfassung\ZeitApp\poppler\bin

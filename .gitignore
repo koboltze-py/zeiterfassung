@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Database (lokale Daten, nicht ins Repo)
+database/data/*.db
+
+# Ausgabe-PDFs
+output/
+
+# EasyOCR Modelle (groß, werden automatisch heruntergeladen)
+.EasyOCR/
+
+# VS Code
+.vscode/
+
+# Poppler Binaries (zu groß, separat installieren)
+poppler/
+
+# Debug-Bilder
+*.png
+
+# OS
+Thumbs.db
+.DS_Store
